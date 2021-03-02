@@ -2197,7 +2197,7 @@ write_dnsmasq_conf() {
 		dhcp-range=${GATEWAY4%.*}.10,${GATEWAY4%.*}.250,255.255.255.0
 		dhcp-option-force=option:router,${GATEWAY4}
 		#log-dhcp
-		log-facility=$CONFDIR/dnsmasq.log
+		log-facility=-
 		bogus-priv
 		domain-needed
 	EOF
